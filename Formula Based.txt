@@ -1,0 +1,237 @@
+Formula Based
+
+
+Q1.Write a Java Program to find area of Rectangle
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int length=sc.nextInt();
+      int breadth=sc.nextInt();
+      int area=length*breadth;
+      System.out.println(area);
+}
+}
+input:5 4
+output:20
+
+Q2.Write a Java Program to find area of Square
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int side=sc.nextInt();
+      int area=side*side;
+      System.out.println(area);
+}
+}
+input:5
+output:25
+
+
+Q3.Write a Java Program to find area of Triangle
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int base=sc.nextInt();
+      int height=sc.nextInt();
+      double area=0.5*(base*height);
+      System.out.println((int)area);
+}
+}
+input:2 6
+output:6
+
+Q4.Write a Java Program to find area of circle
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+     float rad=sc.nextInt();
+      double area=3.14*rad*rad;
+      System.out.println(area);
+}
+}
+input:5
+output:78.5
+
+
+Q5.Write a Java Program to find the distance between two points
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int x1=sc.nextInt();
+      int y1=sc.nextInt();
+      int x2=sc.nextInt();
+      int y2=sc.nextInt();
+      double d=Math.sqrt((Math.pow(x2-x1,2))+(Math.pow(y2-y1,2)));
+      System.out.println(d);
+}
+}
+input:5 4 3 2
+output:2.828427124
+
+
+Q6.Write a Java Program to calculate Fahrenheit to Celsius
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      double F=sc.nextInt();
+      double C=(F-32)*5/9;
+      System.out.printf("%.2f",C);
+}
+}
+input:56
+output:13.33
+
+Q7.Write a Java Program to calculate Javaelsius to Fahrenheit
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      double C=sc.nextInt();
+      double F=(C*1.8)+32;
+      System.out.println(F);
+}
+}
+input:20
+output:68.0
+
+
+Q8.Write a Java Program to find Perimeter of a Square
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int side=sc.nextInt();
+      int peri=4*side;
+      System.out.println(peri);
+}
+}
+input:5
+output:20
+
+
+Q9.Write a Java Program to find Perimeter of a Rectangle
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int l=sc.nextInt();
+      int b=sc.nextInt();
+      int peri=2*(l+b);
+      System.out.println(peri);
+ 
+}
+}
+input:6 9
+output:30
+
+
+Q10.Write a Java Program to find Perimeter of a Triangle
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int a=sc.nextInt();
+      int b=sc.nextInt();
+      int c=sc.nextInt();
+      int peri=a+b+c;
+      System.out.println(peri);
+ 
+}
+}
+input:1 2 3
+output:6
+
+
+Q11.Write a Java Program to find Javaircumference of a Javaircle
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int rad=sc.nextInt();
+      double circumference=2*3.14*rad;
+      System.out.println(circumference);
+ 
+}
+}
+input:3
+output:18.84
+
+
+Q12.Write a Java Program to find Surface Area, Volume, and Perimeter of a cube
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int side=sc.nextInt();
+      int surfacearea=6*side*side;
+      int volume=side*side*side;
+      int peri=12*side;
+      System.out.println(surfacearea);
+       System.out.println(volume);
+        System.out.println(peri);
+ 
+}
+}
+input:5
+output:150 125 60
+
+
+Q13.Write a Java Program to find Surface Area and Volume of a cuboid
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int l=sc.nextInt();
+      int w=sc.nextInt();
+      int h=sc.nextInt();
+      int surfacearea=2*(l*w + l*h + w*h);
+      int volume=l*w*h;
+      System.out.println(surfacearea);
+       System.out.println(volume);
+}
+}
+input:10 5 2
+output:160 100
+
+
+Q14.Write a Java Program to find Surface Area and Volume of a Sphere
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      double rad=sc.nextInt();
+      double surfacearea=4*Math.PI*rad*rad;
+      double volume=(4.0/3.0)*Math.PI*rad*rad*rad;
+      System.out.println(surfacearea);
+       System.out.println(volume);
+}
+}
+input:2
+output:50.26548245743669    33.510321638291124
+
+
+Q15.Write a Java Program to find Surface Area and Volume of a cylinder
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      double rad=sc.nextInt();
+      double hgt=sc.nextInt();
+      double curvedsurfacearea=2*Math.PI*rad*hgt;
+      double totalsurfacearea=2*Math.PI*rad*(rad+hgt);
+      double volume=Math.PI*rad*rad*hgt;
+      System.out.println(totalsurfacearea);
+      System.out.println(curvedsurfacearea);
+       System.out.println(volume);
+}
+}
+input:3 5
+output:150.79644737231007
+94.24777960769379
+141.3716694115407

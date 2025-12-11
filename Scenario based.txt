@@ -1,0 +1,272 @@
+
+
+
+
+
+
+
+Scenario Based
+
+
+Q1.A shop offers festival discounts. The customer enters the original price and discount percentage. The program must calculate the discount amount and the final price payable after applying the discount.
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int price=sc.nextInt();
+      int discountpercent=sc.nextInt();
+      float discount=(price*discountpercent)/100;
+      float finalprice=price-discount;
+      System.out.println(discount);
+      System.out.println(finalprice);
+}
+}
+input:1000 10
+output:100.0  900.0
+
+
+
+Q2.Write a Java Program to convert Minutes to Seconds
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int min=sc.nextInt();
+      int sec=min*60;
+      System.out.println(sec);
+}
+}
+input:5
+output:300
+
+Q3.Three friends eat at a restaurant and get a single bill. They want to split the total bill equally. The program calculates how much each friend must pay.
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int totalbill=sc.nextInt();
+      int perperson=totalbill/3;
+      System.out.println("Each frined pay:" + perperson);
+}
+}
+input:1500
+output:Each friend pay:500
+
+
+Q4.A person drives at a constant speed. Given the speed (km/hr) and time (hr), the program must calculate the distance travelled using: distance = speed × time.
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int speed=sc.nextInt();
+      int time=sc.nextInt();
+      int distance=speed*time;
+      System.out.println("Distance:" + distance);
+}
+}
+input:60 2
+output:Distance:120
+
+
+
+Q5.Write a Java Program to convert Kilometers to Meters
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      double km=sc.nextDouble();
+      double m=km*1000;
+      System.out.println(m);
+}
+}
+input:3.5
+output:3500.0
+
+
+Q6.Write a Java Program to convert Bytes to bits
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int bytes=sc.nextInt();
+      int bits=bytes*8;
+      System.out.println(bits);
+}
+}
+input:10
+output:80
+
+
+
+Q7.A teacher distributes candies equally among students. The program finds how many candies each student gets and how many remain undistributed.
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int candies=sc.nextInt();
+      int students=sc.nextInt();
+      int perstudent=candies/students;
+      int remaining=candies%students;
+      System.out.println("Each gets:" + perstudent);
+      System.out.println("Remaining:" + remaining);
+}
+}
+input:50 6
+output:Each gets:8  Remaining:2
+
+
+Q8.A bakery produces a fixed number of cakes every hour. Given cakes per hour and total hours, the program calculates total cakes made.
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int cakesperhour=sc.nextInt();
+      int hrs=sc.nextInt();
+      int totalcakes=cakesperhour*hrs;
+      System.out.println("Total cakes:" + totalcakes);
+}
+}
+input:10 5
+output:Total cakes:50
+
+
+
+Q9.Write a Java Program to calculate Simple Interest
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int p=sc.nextInt();
+      int n=sc.nextInt();
+      int r=sc.nextInt();
+     double interest=(p*n*r)/100;
+     System.out.println(interest);
+}
+}
+input:1000 5 2
+output:100.0
+
+
+Q10.A company calculates employee salary using: Basic + HRA + Allowance. The program must compute the total salary.
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int basic=sc.nextInt();
+      int hra=sc.nextInt();
+      int allowance=sc.nextInt();
+      int salary=basic+hra+allowance;
+      System.out.println("Total salary:" + salary);
+}
+}
+input:20000  5000  3000
+output:Total salary:28000
+
+
+Q11.A shopkeeper sells an item at a profit. Given cost price and profit, calculate the selling price using: SP = CP + Profit.
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int costprice=sc.nextInt();
+      int profit=sc.nextInt();
+      int SP=costprice+profit;
+      System.out.println("Selling Price:" + SP);
+}
+}
+input:500 100
+output:Selling Price:600
+
+
+Q12.A product is sold at a loss. Given selling price and loss amount, the program calculates the cost price using: CP = SP + Loss.
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int sellingprice=sc.nextInt();
+      int loss=sc.nextInt();
+      int costprice=sellingprice+loss;
+      System.out.println("Cost Price:" + costprice);
+}
+}
+input:400 50
+output:Cost Price:450
+
+
+Q13.A fruit shop has an offer: Buy 3 mangoes and get 1 free. Based on the mango price and total mangoes purchased, compute total mangoes received and amount to pay.
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int price=sc.nextInt();
+      int buy=sc.nextInt();
+      int free=buy/3;
+      int amt=price*buy;
+      int received=buy+free;
+      System.out.println("Total Mangoes:" + received);
+      System.out.println("Amount:"+amt);
+}
+}
+input:20 10
+output:Total Mangoes:13   Amount:200
+
+
+Q14.A stationery shop offers: Buy 5 pens, pay only for 3. Given price per pen and pens bought, the program calculates how many pens need to be paid for and total cost.
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int penprice=sc.nextInt();
+      int buy=sc.nextInt();
+      int free=buy/3;
+      int payfor=buy-free;
+       int amt=penprice*payfor;
+      System.out.println("Pay for:" + payfor);
+      System.out.println("Amount:"+amt);
+}
+}
+input:10 12
+output:Pay for:8  Amount:80
+
+
+Q15.An ATM dispenses money in ₹2000, ₹500, and ₹100 notes. For a given amount, calculate the number of each note required (highest denomination first).
+import java.util.Scanner;
+public class Operator {
+    public static void main(String []args){
+      Scanner sc= new Scanner(System.in);
+      int amt=sc.nextInt();
+      int n2000=amt/2000;
+      amt=amt%2000;
+       int n500=amt/500;
+      amt=amt%500;
+       int n100=amt/100;
+      amt=amt%100;
+      System.out.println("2000 notes:"+n2000);
+      System.out.println("500 notes:" + n500);
+      System.out.println("100 notes:"+n100);
+}
+}
+input:3700
+output:2000 notes:1  500 notes:3   100 notes:2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
